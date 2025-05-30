@@ -1,4 +1,4 @@
-Welcome to the CODSOFT wiki!
+Welcome to the wiki!
 
 Images used in Task 4: Rock,Paper,Scissors Game are attached below:
 
